@@ -24,7 +24,7 @@
     "jspdf": "^2.4.0",
     "jspdf-autotable": "^3.5.23",
     "moment": "^2.29.1",
-    "mongoose": "^5.12.4",
+    "mongoose": "^6.13.13",
     "nuxt": "^2.15.8",
     "nuxt-socket-io": "^2.0.0",
     "qrcode": "^1.4.4",
